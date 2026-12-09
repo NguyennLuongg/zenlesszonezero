@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8dce9">
+<title>Bảng giá dịch vụ</title>
+<style>
+:root{--pink:#d979a3;--deep:#98516f;--pale:#fff7fb;--line:#f0c5d8;--ink:#694455}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#fff9fc,#fceaf2);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:28px 15px 45px}
+.wrap{max-width:760px;margin:auto}
+header{text-align:center;padding:24px 12px 20px}
+.cat{font-size:35px;display:block;margin-bottom:7px}
+h1{margin:0;color:var(--deep);font-size:clamp(28px,6vw,42px);letter-spacing:2px}
+.sub{margin:8px 0 0;color:#a9788e;font-size:14px}
+.panel{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(164,91,124,.08)}
+table{width:100%;border-collapse:collapse}
+th{background:#f8e0eb;color:var(--deep);font-size:14px;text-align:left;padding:15px 18px}
+td{padding:13px 18px;border-top:1px solid #f4dce7;font-size:15px}
+td:last-child{text-align:right;font-weight:750;color:var(--deep);white-space:nowrap}
+tr:hover td{background:#fff9fc}
+.notes{margin-top:16px;padding:17px 19px;background:#fff;border:1px solid var(--line);border-radius:17px;font-size:14px;line-height:1.7}
+.notes strong{color:var(--deep)}
+.notes ul{margin:8px 0 0;padding-left:20px}
+.links{margin-top:20px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.link{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 10px;text-decoration:none;color:var(--deep);font-weight:700;background:#fff;border:1px solid var(--line);border-radius:14px;transition:.18s}
+.link:hover{background:#fce8f1;transform:translateY(-2px)}
+.discord{cursor:pointer;font:inherit}
+footer{text-align:center;color:#b28a9d;font-size:12px;margin-top:22px}
+@media(max-width:520px){body{padding:15px 10px 30px}.links{grid-template-columns:1fr}.link{padding:12px}td{padding:12px 11px;font-size:13px}th{padding:13px 11px} .notes{font-size:13px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+<span class="cat">૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</span>
+<h1>BẢNG GIÁ DỊCH VỤ</h1>
+<p class="sub">Bảng giá được cập nhật · Đơn vị: nghìn đồng (k)</p>
+</header>
+
+<section class="panel" aria-label="Bảng giá">
+<table>
+<thead><tr><th>Dịch vụ</th><th style="text-align:right">Giá</th></tr></thead>
+<tbody>
+<tr><td>Combo cốt truyện chính</td><td>180k</td></tr>
+<tr><td>Cốt truyện lẻ / mùa</td><td>15–30k</td></tr>
+<tr><td>Lỗ hổng (full cả 2)</td><td>200k</td></tr>
+<tr><td>Vùng đất</td><td>90k</td></tr>
+<tr><td>Đô thị</td><td>70k</td></tr>
+<tr><td>Vùng đất Full</td><td>140k</td></tr>
+<tr><td>Quest xanh (10 cái)</td><td>20k</td></tr>
+<tr><td>Chiến đấu lẻ</td><td>2k</td></tr>
+<tr><td>Khám phá / giải đố lẻ</td><td>3k</td></tr>
+<tr><td>Event lẻ (1 event)</td><td>30k</td></tr>
+<tr><td>Daily (1 ngày)</td><td>4k</td></tr>
+<tr><td>Weekly (1 tuần)</td><td>10k</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="notes">
+<strong>Lưu ý</strong>
+<ul>
+<li>Vùng đất 90k không bao gồm Full Ether và Bình Loạn.</li>
+<li>Vùng đất Full gồm Full Ether, Full LV, Bình Loạn, Chiến Tuyến,... không bao gồm thành tựu.</li>
+<li>Content Skill Issue không nhận cứu.</li>
+</ul>
+</section>
+
+<nav class="links" aria-label="Liên kết">
+<a class="link" href="https://drive.google.com/drive/folders/19Lhrbh2vSoRsor8Lq507vxo2dYI5PLb6" target="_blank" rel="noopener noreferrer">↗ Google Drive</a>
+<a class="link" href="https://www.facebook.com/share/1Pyurg1K9U/" target="_blank" rel="noopener noreferrer">↗ Facebook</a>
+<button class="link discord" type="button" onclick="copyDiscord()">♧ arzufuline</button>
+</nav>
+<footer id="copy-status">Discord: arzufuline · Nhấn vào tên để sao chép</footer>
+</main>
+<script>
+function copyDiscord(){
+  const status=document.getElementById('copy-status');
+  if(navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText('arzufuline').then(()=>status.textContent='Đã sao chép Discord: arzufuline').catch(()=>status.textContent='Discord: arzufuline');
+  }else{
+    status.textContent='Discord: arzufuline';
+  }
+}
+</script>
+</body>
+</html>
